@@ -2,12 +2,12 @@
 For each issue created, labels should be added an maintained so people can stay up-to-date with progress and issue information. Correctly labeled issues make organization, and filtering much easier to manage. This page will outline the schema, and use of each label for general ease of use and organization.
 
 ## Table of Contents
-- [Label Categories](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/_new#label-categories)
-- [Specific Label Definitions](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/_new#specific-label-definitions)
-  - [Priority Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/_new#priority-labels)
-  - [Status Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/_new#status-labels)
-  - [Type 1 Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/_new#type-1-labels)
-  - [Type 2 Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/_new#type-2-labels)
+- [Label Categories]https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#label-categories)
+- [Specific Label Definitions](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#specific-label-definitions)
+  - [Priority Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#priority-labels)
+  - [Status Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#status-labels)
+  - [Type 1 Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#type-1-labels)
+  - [Type 2 Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#type-2-labels)
 
 ## Label Categories
 There are three main types of labels; each one _should occur once_, and only once:
