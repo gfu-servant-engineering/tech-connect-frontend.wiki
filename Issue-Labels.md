@@ -2,7 +2,7 @@
 For each issue created, labels should be added an maintained so people can stay up-to-date with progress and issue information. Correctly labeled issues make organization, and filtering much easier to manage. This page will outline the schema, and use of each label for general ease of use and organization.
 
 ## Table of Contents
-- [Label Categories]https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#label-categories)
+- [Label Categories](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#label-categories)
 - [Specific Label Definitions](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#specific-label-definitions)
   - [Priority Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#priority-labels)
   - [Status Labels](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Issue-Labels#status-labels)
