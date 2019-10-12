@@ -1,4 +1,3 @@
-# Issue Labels
 For each issue created, labels should be added an maintained so people can stay up-to-date with progress and issue information. Correctly labeled issues make organization, and filtering much easier to manage. This page will outline the schema, and use of each label for general ease of use and organization.
 
 ## Table of Contents
