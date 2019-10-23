@@ -1,10 +1,12 @@
-For the ease of use for upcoming user's and potential clients we are creating a basis on which User's Needs are going to be explained and developed. 
+For the ease of use for upcoming user's and potential clients we are creating a basis on which User's Needs are going to be explained and developed. This page will outline the various user's along with the needs that they would be attempting to accomplish. Not only will this page do that but it will also explain what the MVP and Post-MVP requirements are.
 
 
 ## Table of Contents
 - [Basic User Needs](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#basic-user-needs)
   - [Sponsors](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#sponsors)
   - [Non-Sponsors](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#non--sponsors)
+  - [Administrators](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#administrators)
+  - [Moderators](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#moderators)
 - [Minimum Viable Product](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#minimum-viable-product)
 - [Post-MVP](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#post--mvp)
 
@@ -14,10 +16,14 @@ As a group and partner with Mission Aviation Fellowship(MAF) we are agreeing tha
 ### Sponsors
 - Sponsor projects
   - Upload projects for others to give input, advice, or solve
+  - Have their own profiles to display their projects as well as their information to help others navigate to their own website and quick lines of communication
 ### Non-Sponsors
 - User's that can affect Sponsor projects
   - By either giving input, advice, or assisting in solving the project
-
+### Administrators
+- Those with UNLIMITED POWER
+### Moderators
+- Those with a large amount of power
 
 
 ## Minimum Viable Product
