@@ -18,16 +18,19 @@ As a group and partner with Mission Aviation Fellowship(MAF) we are agreeing tha
   - Upload projects for others to give input, advice, or solve
   - Have their own profiles to display their projects as well as their information to help others navigate to their own website and quick lines of communication
 ### Non-Sponsors
-- User's that can affect Sponsor projects
+- Users that can affect Sponsor projects
   - By either giving input, advice, or assisting in solving the project
 ### Administrators
 - Those with UNLIMITED POWER
+- Those in charge of the website
 ### Moderators
 - Those with a large amount of power
+- Those who help sponsors with getting involved with the website
+- Those who facilitate and monitor the website to assist sponsors and users
 
 
 ## Minimum Viable Product
-Minimum Viable Product, more commonly known among businesses as MVP, is what we have agreed to be the new product with sufficient and maintainable features to satisfy initial adopters of the website
+Minimum Viable Product, more commonly known among businesses as MVP, is what we have agreed to be the new product with sufficient and maintainable features to satisfy initial adopters of the website.
 
 ## Post-MVP
-Post-MVP is the support, improvements, and quality of life additions to the MVP that were determined to still be viable for a better product yet not necessary for a release
+Post-MVP is the support, improvements, and quality of life additions to the MVP that were determined to still be viable for a better product yet not necessary for a release. We have deemed some issues within our program Post-MVP due to those previous stated reasons. Nevertheless we do have plans to further expand and implement these ideas into the system later on. Thus creating a more simple and smoothed out website for both Sponsors and day-to-day users.
