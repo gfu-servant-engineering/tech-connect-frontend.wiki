@@ -5,18 +5,32 @@ This page will provide clearer, and more descriptive information at the system. 
   - [Cloning the Repository](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#cloning-the-repository)
   - [Dependency Installation](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#dependency-installation)
 - [Useful Tools](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#userful-tools)
-  - [Sublime Text](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#sublime-text)
+  - [Sublime Text 3](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#sublime-text-3)
     - [Plugins](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#plugins)
 
 ## Basic Environment Setup
 
 ### Cloning the Repository
+- Thus far the simplest way to begin working on the front-end of this project is to clone the existing code and information onto you computer. This is really basic stuff and great for users to utilize, especially for those users who have little to no experience with any sort of git repository before.
+- Your first step is to navigate to the repository page, and under the name of the repo there is a "Clone or download" button, just click that. Then click the icon next to the URL. Open up Git Bash(the ideal command program to use). Be sure to be in the current working directory you want the clone to be sent to on your computer. Then type in the prompt window "git clone" and paste in your URL that you copied. Press enter on your computer and then your local clone of the repository will be created.
 
 ### Dependency Installation
+- README.MD 
 
+- In order to "yarn build" your information from the command prompt you need to be sure that you have the most current version of "nodejs" given that this is a crucial component of the system. You should double check that you are using the version 12.x for the build to work correctly. Node.js uses an event-driven I/O model that is efficient in the cases of use for data-intensive real-time applications that can run across distributed devices. Much like that of the Tech-Connect project. So making sure that the correct version is installed is vital to the build running correctly.
+ 
 ## Useful Tools
 
-### Sublime Text
+### Sublime Text 3
+Having extra developmental tools are completely optional. Yet we have found some tools to help the project be much nicer and not seem completely daunting but make the process of work much more convenient going in the development phases.
 
+- Sublime Text 3 is the most current version of Sublime Text. This is a lightweight, cross-platform code editor. Mainly known for its speed, ease of use, and readability. It also have the great capability of using Package Control and creating custom settings As a group we have been using the same IDE and have chosen this one to use.
 
 #### Plugins
+- git-gutter
+  - This is a nice add-one if you enable it. Git-gutter will show you which lines of code have been added, removed, or modified in the sign column of the editor.
+- Babel
+  - Enable Babel syntax highlighting for increased readability regarding our current code. The highlighter will assist in noticing key words that will influence the running of the code, as well as help the coder identify key spots within the inner workings of the lines.
+
+
+
