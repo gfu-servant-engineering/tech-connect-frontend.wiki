@@ -1,10 +1,10 @@
-This page will provide clearer, and more descriptive information at the system. As well as about how the setup an environment in order to start development on this repository.
+This page will provide clearer, and more descriptive information pertaining to the system the system. As well as about how the setup an environment in order to start development on this repository and helpful tools that we have been using to assist in the project.
 
 ## Table of Contents
 - [Basic Environment Setup](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#basic-environment-setup)
   - [Cloning the Repository](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#cloning-the-repository)
   - [Dependency Installation](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#dependency-installation)
-- [Useful Tools](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#userful-tools)
+- [Useful Tools](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#useful-tools)
   - [Sublime Text 3](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#sublime-text-3)
     - [Plugins](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front--End-Setup-Info#plugins)
 
