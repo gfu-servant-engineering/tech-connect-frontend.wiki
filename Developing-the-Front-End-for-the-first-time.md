@@ -1,0 +1,1 @@
+This page will attempt to help the user learn how to develop and build the Front End of the project in order for it to implement the new information and code that have been provided.
