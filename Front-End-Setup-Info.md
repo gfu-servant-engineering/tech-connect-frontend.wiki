@@ -15,7 +15,13 @@ This page will provide clearer, and more descriptive information pertaining to t
 - Your first step is to navigate to the repository page, and under the name of the repo there is a "Clone or download" button, just click that. Then click the icon next to the URL. Open up Git Bash(the ideal command program to use). Be sure to be in the current working directory you want the clone to be sent to on your computer. Then type in the prompt window "git clone" and paste in your URL that you copied. Press enter on your computer and then your local clone of the repository will be created.
 
 ### Dependency Installation
-- README.MD 
+- A ReadMe file, along with extra licensing, guideline, and codes of conduct, helps the users communicate expectations and manage contributions to the project. Often times a ReadMe file will be the first thing a visitor should see when visiting the repository.
+ - Typical information within a ReadMe file may include:
+   - What the project does
+   - Why the project is useful
+   - How users can get started with the project
+   - Where the users can look for help
+   - Who maintains and contributes to the project
 
 - In order to "yarn build" your information from the command prompt you need to be sure that you have the most current version of "nodejs" given that this is a crucial component of the system. You should double check that you are using the version 12.x for the build to work correctly. Node.js uses an event-driven I/O model that is efficient in the cases of use for data-intensive real-time applications that can run across distributed devices. Much like that of the Tech-Connect project. So making sure that the correct version is installed is vital to the build running correctly.
  
