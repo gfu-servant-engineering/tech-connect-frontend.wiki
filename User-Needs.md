@@ -23,6 +23,7 @@ As a group and partner with Mission Aviation Fellowship(MAF) we are agreeing tha
 ### Administrators
 - Those with UNLIMITED POWER
 - Those in charge of the website
+- Also at this point we are thinking that these people will be the ones who will decided whether or to accept certain projects. As well as choose what to do with current, upcoming, and completed projects.
 ### Moderators
 - Those with a large amount of power
 - Those who help sponsors with getting involved with the website
