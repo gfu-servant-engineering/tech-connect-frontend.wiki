@@ -9,7 +9,7 @@ For the ease of use for upcoming user's and potential clients we are creating a 
   - [Moderators](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#moderators)
 - [Minimum Viable Product](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#minimum-viable-product)
 - [Post-MVP](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#post--mvp)
-
+  - [Post-MVP Goals](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/User-Needs#post--mvp-goals)
 
 ## Basic User Needs
 As a group and partner with Mission Aviation Fellowship(MAF) we are agreeing that the ease of use and clarity of Tech Connect is our highest priority.
@@ -35,3 +35,7 @@ Minimum Viable Product, more commonly known among businesses as MVP, is what we 
 
 ## Post-MVP
 Post-MVP is the support, improvements, and quality of life additions to the MVP that were determined to still be viable for a better product yet not necessary for a release. We have deemed some issues within our program Post-MVP due to those previous stated reasons. Nevertheless we do have plans to further expand and implement these ideas into the system later on. Thus creating a more simple and smoothed out website for both Sponsors and day-to-day users.
+
+### Post-MVP Goals
+- Currently we are looking at making the success stories or projects page compatible with scrolling down through the page to be able to easily look through more projects.
+- Perhaps make a viewing mode that is only for Admins or Mods that provide them with an easier time directly influencing the website.
