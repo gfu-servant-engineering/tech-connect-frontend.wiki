@@ -1,4 +1,4 @@
-This page will provide clearer, and more descriptive information pertaining to the system the system. As well as about how the setup an environment in order to start development on this repository and helpful tools that we have been using to assist in the project.
+This page will provide clearer, and more descriptive information pertaining to setting up the . As well as about how the setup an environment in order to start development on this repository and helpful tools that we have been using to assist in the project.
 
 # Table of Contents
 - [Basic Environment Setup](https://github.com/gfu-servant-engineering/tech-connect-frontend/wiki/Front-End-Setup-Info#basic-environment-setup)
@@ -13,24 +13,31 @@ This will take you through a step-by-step setup on how you can begin working on 
 ## Linux Ubuntu
 
 Node v12.x is required, use these commands do download and install:
-```
+```shell
 $ curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
 $ sudo apt-get install -y nodejs
 ```
-
+We will also be using Yarn as the main package manager, install the latest stable version:
+```shell
+$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+$ sudo apt update && sudo apt install yarn
+```
 Next, clone the repository somewhere on your disk and install the necessary node packages:
-```
+```bash
+$ git clone https://github.com/gfu-servant-engineering/tech-connect-frontend.git
 $ cd tech-connect-frontend
-$ npm install
+$ yarn
 ```
 
-Note: You must run `$ npm install` every time a new package is added to `package.json` to update your local packages in `node_modules`
+Note: You must run `$ yarn` every time a new package is added to `package.json` to update your local packages in `node_modules`
 
 The last step is placing a file with Auth0 environment variables to access the locally hosted webpage. For this, developers should have been invited to a shared LastPass folder with the information for this part. Find the 'Tech Connect - Environment Variables' in the LastPass folder and follow the directions listed.
 
-After that final step, you should be good to run `$ npm run develop` to bring up a live locally hosted webpage of the repository at http://localhost:8000/
+Next, you must follow the [instructions for installing and running the backend repo](https://github.com/gfu-servant-engineering/tech-connect-backend/wiki/Backend-Setup-Info) and run the local backend *before* starting the frontend.
 
-You can also run `$ npm run build` to build the site and see if it compiled correctly.
+After that final step, you should be good to run `$ yarn develop` to bring up a live locally hosted webpage of the repository at http://localhost:8000/
+
+You can also run `$ yarn build` to build the site and see if it compiled correctly.
 
 ## Other
 ### Cloning the Repository
@@ -46,7 +53,7 @@ You can also run `$ npm run build` to build the site and see if it compiled corr
    - Where the users can look for help
    - Who maintains and contributes to the project
 
-- In order to "yarn build" your information from the command prompt you need to be sure that you have the most current version of "nodejs" given that this is a crucial component of the system. You should double check that you are using the version 12.x for the build to work correctly. Node.js uses an event-driven I/O model that is efficient in the cases of use for data-intensive real-time applications that can run across distributed devices. Much like that of the Tech-Connect project. So making sure that the correct version is installed is vital to the build running correctly.
+- In order to `yarn build` the site from the command prompt you need to be sure that you have the most current version of "nodejs" given that this is a crucial component of the system. You should double check that you are using the version 12.x for the build to work correctly. Node.js uses an event-driven I/O model that is efficient in the cases of use for data-intensive real-time applications that can run across distributed devices. Much like that of the Tech-Connect project. So making sure that the correct version is installed is vital to the build running correctly.
  
 # Useful Tools
 
